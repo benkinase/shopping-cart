@@ -1,88 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>greenwall|shop</title>
-    <link rel="stylesheet" href="./css/index.css" />
-    <script src="./js/index.js" defer></script>
-  </head>
-  <body>
-    <header class="main__header">
-      <nav class="main__nav nav">
-        <ul class="nav__links">
-          <li><a href="index.html">home</a></li>
-          <li class="cart__link" onclick="gotoCart()">
-            <div class="cart__value__container">
-              <i class="fa fa-shopping-cart"></i>
-              <span id="cart__count">0</span>
-            </div>
-          </li>
-        </ul>
-        <div class="underline__nav_items"></div>
-      </nav>
-      <h2 class="shop__name shop__name__large">greenwall</h2>
-    </header>
-    <main class="main__wrapper">
-      <section class="container content__section" id="auth__section">
-        <h2 class="section__header">Login</h2>
-        <div class="underline__section__header"></div>
 
-        <div class="form__container">
-          <form action="#" class="auth__form">
-            <div class="input__control">
-              <small></small>
-              <input type="text" name="username" placeholder="Username" />
-            </div>
-            <div class="input__control">
-              <small></small>
-              <input type="password" name="password" placeholder="Password" />
-            </div>
-            <div class="input__control">
-              <button class="auth__button">login</button>
-            </div>
-          </form>
-        </div>
-      </section>
-    </main>
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>greenwall</title>
+  <link rel="stylesheet" href="./css/index.css" />
+  <script src="./js/index.js" defer></script>
+</head>
 
-    <footer class="main__footer" id="footer">
-      <div class="container main__footer__container">
-        <div class="footer__left">
-          <h3 class="shop__name shop__name_footer">greenwall</h3>
-          <div class="underline__shop__name"></div>
-        </div>
-        <ul class="footer_right">
-          <li>
-            <a
-              href="https://www.linkedin.com/in/benjamin-gbenimako/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <i class="fab fa-linkedin icon"></i>
-            </a>
-          </li>
-          <li>
-            <a
-              href="https://www.github.com/benkinase"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <i class="fab fa-github icon"></i>
-            </a>
-          </li>
-          <li>
-            <a
-              href="https://twitter.com/gbenimako"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <i class="fab fa-twitter icon"></i>
-            </a>
-          </li>
-        </ul>
+<body>
+  <header class="main__header">
+    <nav class="main__nav nav">
+      <ul class="nav__links">
+        <li><a href="index.html">home</a></li>
+        <li class="cart__link" onclick="gotoCart()">
+          <div class="cart__value__container">
+            <i class="fa fa-shopping-cart"></i>
+            <span id="cart__count">0</span>
+          </div>
+        </li>
+      </ul>
+      <div class="underline__nav_items"></div>
+    </nav>
+    <h2 class="shop__name shop__name__large">greenwall</h2>
+  </header>
+  <main class="main__wrapper">
+    <section class="container content__section" id="auth__section">
+      <h2 class="section__header">Login</h2>
+      <div class="underline__section__header"></div>
+
+      <div class="form__container">
+        <form action="#" class="auth__form">
+          <div class="input__control">
+            <small></small>
+            <input type="text" name="username" placeholder="Username" />
+          </div>
+          <div class="input__control">
+            <small></small>
+            <input type="password" name="password" placeholder="Password" />
+          </div>
+          <div class="input__control">
+            <button class="auth__button">login</button>
+          </div>
+        </form>
       </div>
-    </footer>
-  </body>
+    </section>
+  </main>
+
+  <footer class="main__footer" id="footer">
+    <div class="container main__footer__container">
+      <div class="footer__left">
+        <h3 class="shop__name shop__name_footer">greenwall</h3>
+        <div class="underline__shop__name"></div>
+      </div>
+      <ul class="footer_right">
+        <li>
+          <a href="https://www.linkedin.com/in/benjamin-gbenimako/" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-linkedin icon"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.github.com/benkinase" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-github icon"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://twitter.com/gbenimako" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-twitter icon"></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+</body>
+
 </html>
